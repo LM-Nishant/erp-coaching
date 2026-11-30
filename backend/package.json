@@ -52,12 +52,12 @@
     "@types/express": "^5.0.5",
     "@types/jsonwebtoken": "^9.0.10",
     "@types/multer": "^2.0.0",
-    "@types/node": "^22.19.0",
+    "@types/node": "^22.20.7",
     "@types/supertest": "^7.2.1",
     "pino-pretty": "^13.1.2",
     "socket.io-client": "^4.8.4",
     "supertest": "^7.1.4",
     "tsx": "^4.20.6",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }
