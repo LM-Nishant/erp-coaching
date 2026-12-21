@@ -185,7 +185,7 @@ services:
   # the host network, as LiveKit recommends for WebRTC media. Keys, ports, firewall and TLS:
   # docs/integrations/live-streaming.md. Variables use ${VAR:-} so that the default stack never needs them.
   livekit:
-    image: livekit/livekit-server:v1.13.11
+    image: livekit/livekit-server:v1.14.1
     profiles: [livekit]
     restart: unless-stopped
     network_mode: host
