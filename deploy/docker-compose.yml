@@ -232,7 +232,7 @@ services:
 
   # Records live classes into the livekit-recordings volume; the api imports them on the egress webhook.
   livekit-egress:
-    image: livekit/egress:v1.15.0
+    image: livekit/egress:v1.16.0
     profiles: [livekit]
     restart: unless-stopped
     network_mode: host
